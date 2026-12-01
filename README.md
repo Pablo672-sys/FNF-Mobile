@@ -1,26 +1,66 @@
-# FNF Mobile
+<div align='center'><img src="docs/readme_images/FNF_logo.png" width="800">
 
-Projeto comunitário para preparar uma experiência de Friday Night Funkin' em dispositivos móveis.
+<h2>Friday Night Funkin' is a rhythm game. Built using HaxeFlixel for <a href="https://ldjam.com/events/ludum-dare/47">Ludum Dare 47.</a></h2>
 
-## Plataformas planejadas
+This game was made with love to Newgrounds and its community. Extra love to Tom Fulp.
 
-- **Android:** pacote APK distribuído gratuitamente por GitHub Releases.
-- **iPhone/iPad:** PWA instalável pela opção **Adicionar à Tela de Início** do Safari, hospedada no GitHub Pages.
-- **PC:** ainda não definido.
+</div>
 
-## Estado atual
+- [Playable web demo on Newgrounds!](https://www.newgrounds.com/portal/view/770371)
+- [Demo download builds for Windows, Mac, and Linux from Itch.io!](https://ninja-muffin24.itch.io/funkin)
+- [Download Android builds from Google Play!](https://play.google.com/store/apps/details?id=me.funkin.fnf)
+- [Download iOS builds from the App Store!](https://apps.apple.com/app/id6740428530)
 
-Este repositório é apenas o ponto de partida. **Ainda não contém o jogo, os assets, nem um APK/PWA jogável.** O código-fonte original do jogo precisa ser adicionado antes de configurar compilações reais.
+<div align='center'>
+<table>
+  <tr>
+    <td><img src="docs/readme_images/Title_Card.gif" alt="Title Screen" width="350"/></td>
+    <td><img src="docs/readme_images/Menu.png" alt="Main Menu" width="350"/></td>
+  </tr>
+</table>
+</div>
 
-## Próximos passos
+# Getting Started
 
-1. Adicionar o ZIP/código-fonte original do projeto que você tem autorização para modificar.
-2. Conferir a licença do código e as permissões/licenças separadas de músicas, imagens, personagens e outros assets.
-3. Identificar o sistema de build e a versão exata do projeto.
-4. Adaptar os controles para toque e a interface para telas pequenas.
-5. Preparar a PWA e testar no iPhone.
-6. Configurar a compilação Android e publicar o APK em GitHub Releases.
+**PLEASE USE THE LINKS ABOVE IF YOU JUST WANT TO PLAY THE GAME**
 
-## Aviso
+To learn how to install the necessary dependencies and compile the game from source, please follow our [Compiling Guide](/docs/COMPILING.md).
 
-Este é um projeto independente e não deve ser apresentado como uma versão oficial de Friday Night Funkin'. Mantenha os créditos e avisos de licença exigidos pelo projeto original. Não redistribua músicas, imagens ou outros materiais sem verificar as permissões aplicáveis.
+# Contributing
+
+Check out our [Contributing Guide](/docs/CONTRIBUTING.md) to learn how you can actively contribute to the development of Friday Night Funkin'!
+
+# Modding
+
+Feel free to start learning to mod the game by reading our [documentation](https://funkincrew.github.io/funkin-modding-docs/) and guide to modding.
+
+# Credits and Special Thanks
+
+Full credits can be found in-game, or in the `credits.json` file which is located [here](https://github.com/FunkinCrew/funkin.assets/blob/main/exclude/data/credits.json).
+
+## Programming
+- [ninjamuffin99](https://twitter.com/ninja_muffin99) - Lead Programmer
+- [EliteMasterEric](https://twitter.com/EliteMasterEric) - Programmer
+- [MtH](https://bsky.app/profile/ezfollowers.xyz) - Charting and Additional Programming
+- [GeoKureli](https://twitter.com/Geokureli/) - Additional Programming
+- [ZackDroid](https://x.com/ZackDroidCoder) - Lead Mobile Programmer
+- [MAJigsaw77](https://github.com/MAJigsaw77) - Mobile Programmer
+- [Karim-Akra](https://x.com/KarimAkra_0) - Mobile Programmer
+- [Sector_5](https://github.com/sector-a) - Mobile Programmer
+- [Luckydog7](https://github.com/luckydog7) - Mobile Programmer
+- Our contributors on GitHub
+
+## Art / Animation / UI
+- [PhantomArcade3K](https://twitter.com/phantomarcade3k) - Artist and Animator
+- [Evilsk8r](https://twitter.com/evilsk8r) - Art
+- [Moawling](https://twitter.com/moawko) - Week 6 Pixel Art
+- [IvanAlmighty](https://twitter.com/IvanA1mighty) - Misc UI Design
+
+## Music
+- [Kawaisprite](https://twitter.com/kawaisprite) - Musician
+- [BassetFilms](https://twitter.com/Bassetfilms) - Music for "Monster", Additional Character Design
+
+## Special Thanks
+- [Tom Fulp](https://twitter.com/tomfulp) - For being a great guy and for Newgrounds
+- [JohnnyUtah](https://twitter.com/JohnnyUtahNG/) - Voice of Tankman
+- [L0Litsmonica](https://twitter.com/L0Litsmonica) - Voice of Mommy Mearest

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="FNF Mobile — versão comunitária não oficial para celular.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="FNF Mobile">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/icon-180.png">
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192">
+  <title>FNF Mobile</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101014; color: #fff; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; min-height: 100%; background: #101014; }
+    body { min-height: 100dvh; display: flex; flex-direction: column; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:12px; padding: max(10px, env(safe-area-inset-top)) 14px 10px; background:#19191f; }
+    h1 { font-size: 17px; margin:0; letter-spacing:.04em; }
+    button { border:0; border-radius:10px; padding:10px 13px; background:#f4d03f; color:#111; font-weight:800; }
+    main { flex:1; min-height:0; display:flex; flex-direction:column; }
+    #game { border:0; width:100%; height:100%; min-height:65dvh; flex:1; background:#000; }
+    #missing { margin:auto; max-width:560px; padding:28px; text-align:center; line-height:1.5; }
+    #missing code { color:#f4d03f; }
+    footer { padding:8px 12px max(8px, env(safe-area-inset-bottom)); text-align:center; color:#aaa; font-size:11px; background:#19191f; }
+    body.standalone header { display:none; }
+  </style>
+</head>
+<body>
+  <header><h1>FNF MOBILE</h1><button id="fullscreen" type="button">Tela cheia</button></header>
+  <main>
+    <iframe id="game" title="FNF Mobile" src="./game/index.html" allow="autoplay; fullscreen; gamepad" allowfullscreen hidden></iframe>
+    <section id="missing">
+      <h2>FNF Mobile ainda não foi compilado</h2>
+      <p>Esta é a instalação PWA. Para abrir o jogo, compile a versão HTML5 no Windows e copie os arquivos gerados para <code>pwa/game/</code>.</p>
+      <p>Consulte <strong>MOBILE-START-HERE.md</strong> na raiz do projeto.</p>
+    </section>
+  </main>
+  <footer>Projeto comunitário não oficial. Friday Night Funkin' é propriedade de seus respectivos titulares.</footer>
+  <script>
+    const frame = document.querySelector('#game');
+    const missing = document.querySelector('#missing');
+    fetch('./game/index.html', { method: 'HEAD' }).then(r => {
+      if (r.ok) { frame.hidden = false; missing.hidden = true; }
+    }).catch(() => {});
+    document.querySelector('#fullscreen').addEventListener('click', async () => {
+      try { await (frame.requestFullscreen ? frame.requestFullscreen() : document.documentElement.requestFullscreen()); } catch (_) {}
+    });
+    if (window.matchMedia('(display-mode: standalone)').matches || navigator.standalone) document.body.classList.add('standalone');
+    if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(console.error));
+  </script>
+</body>
+</html>
